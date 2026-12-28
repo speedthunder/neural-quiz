@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>類神經課堂小試</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>類神經課堂小試</h1>
+
+  <section id="start" class="card">
+    <p>共 58 題，每次隨機排序。點選項即作答，不能更改；作答後立刻顯示這題的正確答案，再按「下一題」。</p>
+    <button type="button" class="primary" id="startBtn">開始測驗</button>
+  </section>
+
+  <section id="quiz" class="card" hidden>
+    <div class="bar">
+      <span id="count"></span>
+      <span id="score"></span>
+    </div>
+    <progress id="progress" max="58" value="0" aria-label="作答進度"></progress>
+    <p class="chapter" id="chapter"></p>
+    <h2 id="question" tabindex="-1"></h2>
+    <div id="options" role="group" aria-labelledby="question"></div>
+    <div id="feedback" role="status"></div>
+    <button type="button" class="primary" id="nextBtn" hidden>下一題</button>
+  </section>
+
+  <section id="result" class="card" hidden>
+    <h2 id="resultTitle" tabindex="-1"></h2>
+    <p id="resultText"></p>
+    <button type="button" class="primary" id="againBtn">重新測驗（重新排序）</button>
+  </section>
+</main>
+<div id="effect" aria-hidden="true"></div>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
