@@ -34,8 +34,18 @@
     <button type="button" class="primary" id="againBtn">重新測驗（重新排序）</button>
   </section>
 </main>
+<dialog id="searchBox" aria-labelledby="searchTitle">
+  <div class="bar">
+    <h2 id="searchTitle">題庫搜尋</h2>
+    <button type="button" class="option" id="searchClose">關閉</button>
+  </div>
+  <input type="search" id="searchInput" aria-label="搜尋題目或答案" placeholder="例如：注意力機制、GAN" autocomplete="off" enterkeyhint="search">
+  <p id="searchStatus" class="note" role="status"></p>
+  <ol id="searchResults"></ol>
+</dialog>
 <div id="effect" aria-hidden="true"></div>
 <script src="questions.js"></script>
 <script src="app.js"></script>
+<script src="search.js"></script>
 </body>
 </html>
